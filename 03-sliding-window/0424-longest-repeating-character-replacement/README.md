@@ -4,7 +4,7 @@
 - **Difficulty:** Medium
 - **Topic:** Sliding Window
 - **Date solved:** 24/11/2026
-- **Attempts / time taken:**
+- **Attempts / time taken:** 4+ attempts
 
 ## Problem
 Given a string `s` of uppercase English letters and an integer `k`, you may choose any character of the string and change it to any other uppercase letter at most `k` times. Return the length of the longest substring containing the same letter you can get after performing those replacements.
