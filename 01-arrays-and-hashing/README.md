@@ -1,10 +1,10 @@
 # Arrays & Hashing
 
-Progress: **1/8**
+Progress: **2/8**
 
 | LeetCode # | Problem | Difficulty | Status | Solution |
 |---|---------|------------|--------|----------|
-| 0217 | Contains Duplicate | | ⬜ | |
+| 0217 | Contains Duplicate | Easy | ✅ | [solution](0217-contains-duplicate/) |
 | 0242 | Valid Anagram | | ⬜ | |
 | 0001 | Two Sum | Easy | ✅ | [solution](0001-two-sum/) |
 | 0049 | Group Anagrams | | ⬜ | |
